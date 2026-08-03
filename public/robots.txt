@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://archdioli.com.br/sitemap.xml
