@@ -116,6 +116,7 @@ body {
   justify-content: center;
   align-items: center;
   line-height: 1.1;
+  width: max-content;
 }
 
 .brand-text-main {
@@ -133,9 +134,11 @@ body {
 
 .brand-text-sub {
   font-weight: 500;
-  font-size: clamp(0.95rem, 1.1vw, 1.15rem);
+  width: 100%;
+  font-size: clamp(0.82rem, 0.9vw, 0.96rem);
   color: #ffffff;
-  letter-spacing: 0.22em;
+  letter-spacing: 0.26em;
+  text-align: center;
   margin-top: 1px;
   text-shadow: 
     -0.5px -0.5px 0 rgba(0, 0, 0, 0.8),
@@ -2657,6 +2660,7 @@ body {
   justify-content: center;
   align-items: center;
   line-height: 1.1;
+  width: max-content;
 }
 
 .footer-brand-text-main {
@@ -2668,9 +2672,11 @@ body {
 
 .footer-brand-text-sub {
   font-weight: 500;
-  font-size: 0.95rem;
+  width: 100%;
+  font-size: 0.82rem;
   color: #ffffff;
-  letter-spacing: 0.22em;
+  letter-spacing: 0.26em;
+  text-align: center;
   margin-top: 1px;
 }
 
